@@ -1,13 +1,14 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:05131F,50:0C4A6E,100:075985&height=220&section=header&text=AYMANE%20BOUALAM&fontSize=48&fontColor=BAE6FD&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20Analyst%20%7C%20Penetration%20Tester%20%7C%20Security%20Engineer&descAlignY=58&descSize=18" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:05131F,50:0C4A6E,100:075985&height=220&section=header&text=AYMANE%20BOUALAM&fontSize=48&fontColor=BAE6FD&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20Analyst%20%7C%20Penetration%20Tester%20%7C%20Security%20Engineer&descAlignY=58&descSize=18" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=Offensive+Security+%7C+Web+App+Pentesting;Building+Secure+Cyber+Range+Infrastructure;OWASP+%7C+NIST+%7C+ISO%2FIEC+27001;AI-Assisted+Security+Tooling" alt="Typing SVG" />
-</a>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=Offensive+Security+%7C+Web+App+Pentesting;Building+Secure+Cyber+Range+Infrastructure;OWASP+%7C+NIST+%7C+ISO%2FIEC+27001;AI-Assisted+Security+Tooling" alt="Typing SVG" />
+  </a>
 
-<br/>
+  <br/>
 </div>
+
 
 ---
 
