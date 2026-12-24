@@ -16,12 +16,6 @@
 
 I'm **Aymane Boualam**, a Cybersecurity Analyst and Penetration Tester based in Rabat, Morocco, focused on offensive security, secure infrastructure design, and building tooling that makes security testing faster and more precise.
 
-```yaml
-Role: Cybersecurity Analyst & Penetration Tester
-Focus: Offensive Security / AppSec / Secure Infrastructure
-Frameworks: NIST · ISO/IEC 27001 · OWASP Top 10
-Mindset: Build it secure. Break it properly. Document it clearly.
-```
 
 **🎯 Open To:** Penetration Testing roles · SOC / Security Analyst positions · AppSec Engineering · Freelance security assessments · Collaboration on open-source security tooling
 
